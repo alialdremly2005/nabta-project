@@ -1,0 +1,114 @@
+@charset "utf-8";
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin: 0; padding: 0; background-color: #fff; color: #333;
+}
+
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0px 5%;
+    background: #fff;
+}
+
+.navlogo { width: 100px; 
+
+}
+.navlink { list-style: none; display: flex; gap: 20px; }
+.navlink a { text-decoration: none; color: #555; font-weight: bold; }
+
+.herobaner {
+    background-image: url( "../img/صورة 1.jpg"); 
+    background-size: cover;
+    background-position: center;
+    height:500px;
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+	background-attachment: fixed;
+}
+
+.hero-overlay {
+    background: rgba(0, 0, 0, 0.5);
+    width: 100%; height: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    color: white;
+}
+
+.hero-overlay h1 { font-size: 3.5rem; margin: 0; }
+.hero-overlay h2 { font-size: 1.5rem; text-transform: uppercase; letter-spacing: 2px; }
+
+
+.container {
+    max-width: 1100px;
+    margin: -100px auto 50px auto; 
+    padding: 0 20px;
+    position: relative;
+    z-index: 10;
+}
+
+.video-center {
+    display: flex;       
+    justify-content: center; 
+    align-items: center;    
+    margin: 50px 0;        
+    width: 1000px;           
+}
+
+.video-center iframe {
+    max-width: 100%;       
+    border-radius: 12px;  
+    box-shadow: 0px 10px 25px rgba(0,0,0,0.2); 
+}
+
+
+.grid {
+    display: grid;
+    gap: 15px;
+	grid-template-columns: repeat(auto-fit, minmax(300px, 1fr ))
+} 
+
+.cardlink { text-decoration: none; color: inherit; transition: 0.3s; }
+.cardlink:hover { transform: translateY(-10px); }
+
+.feature-card {
+    background: #fff;
+    overflow: hidde;
+    box-shadow: 0 10px 28px rgba(0,0,0,0.1);
+}
+
+
+.card-header {
+    background-color: #5bbd78; 
+    color: white;
+    padding: 15px;
+    font-size: 1.5rem;
+    font-weight: bold;
+   
+}
+
+.card-body {
+    background-color: #5bbd78; 
+    color: white;
+    padding: 0 15px 20px 15px;
+    min-height: 10px;
+}
+
+.cardimg {
+    width: 100%;
+    height: 350px;
+    object-fit: cover;
+}
+
+@media (max-width: 768px) {
+    .features-container { margin-top: 20px; }
+    .hero-overlay h1 { font-size: 2.2rem; }
+}
+

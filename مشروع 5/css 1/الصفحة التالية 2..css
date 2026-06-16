@@ -1,0 +1,98 @@
+@charset "utf-8";
+/* CSS Document */
+
+body {
+    font-family: 'Segoe UI', Tahoma, sans-serif;
+    background-color: #fcfaf7;
+    margin: 0;
+    padding: 0;
+    line-height: 1.8;
+}
+
+
+.land-header {
+    background-image: url( "../img/apocalyptic-war-zone-landscape-with-destruction.jpg");
+    background-size: cover;
+    background-position: center;
+    color: white;
+    text-align: center;
+}
+
+.dark-overlay {
+    background: rgba(0, 0, 0, 0.6); 
+    padding: 40px 20px 80px 20px; 
+}
+
+.logo-on-bg {
+    margin-bottom: 20px;
+}
+
+.header-logo {
+    width: 120px; 
+    height: auto;
+    filter: drop-shadow(0px 4px 6px rgba(0,0,0,0.5)); 
+}
+
+.land-header h1 {
+    font-size: 2.8rem;
+    margin: 10px 0;
+    color: #ff9800; 
+    text-shadow: 2px 2px 4px rgba(0,0,0,0.8);
+}
+
+.land-header p {
+    font-size: 1.2rem;
+    max-width: 700px;
+    margin: 0 auto;
+}
+
+.container {
+    max-width: 1100px;
+    margin: auto;
+    padding: 20px;
+}
+
+.impact-cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 25px;
+    margin-top: -40px; 
+}
+
+.card {
+    background: white;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+    text-align: center;
+    border-bottom: 5px solid #d32f2f;
+}
+
+.card .icon { font-size: 2.5rem; margin-bottom: 10px; }
+
+.deep-impact {
+    margin-top: 40px;
+    background: #fff;
+    padding: 25px;
+    border-radius: 10px;
+    border-right: 8px solid #795548;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+}
+
+.navbox { text-align: center; margin-top: 40px; }
+.btn {
+    display: inline-block;
+    padding: 10px 25px;
+    margin: 5px;
+    text-decoration: none;
+    border-radius: 5px;
+    font-weight: bold;
+    color: white;
+}
+.btn1 { background: #2e7d32; }
+.btn2 { background: #d32f2f; }
+
+@media (max-width: 768px) {
+    .land-header h1 { font-size: 2rem; }
+    .header-logo { width: 90px; }
+}
